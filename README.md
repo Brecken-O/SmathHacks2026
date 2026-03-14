@@ -1,0 +1,1 @@
+# SmathHacks2026
